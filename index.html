@@ -1,0 +1,306 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chiranjeevi Dhaba · Share your experience</title>
+<meta name="description" content="Ate at Chiranjeevi Dhaba, Bhimavaram? Share your experience on Google in a few taps.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Kaushan+Script&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#D7261E;--red-deep:#A8160F;--yellow:#FFD21F;--gold:#F4A300;--ember:#FF6A1A;--ink:#141010;--cream:#FFF6E4;--body:#4a3b33}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased;
+  background:radial-gradient(rgba(120,70,10,.07) 1px,transparent 1.4px) 0 0/6px 6px,var(--cream)}
+
+/* hero with the real logo */
+.hero{position:relative;overflow:hidden;text-align:center;color:#fff;padding:30px 16px 56px;
+  background:repeating-conic-gradient(from 0deg at 50% 45%,var(--red) 0 7.5deg,var(--red-deep) 7.5deg 15deg);
+  border-bottom:5px solid var(--ink)}
+.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(0,0,0,.18) 1.2px,transparent 1.6px);background-size:9px 9px;mask:linear-gradient(180deg,transparent 30%,#000)}
+.hero>*{position:relative;z-index:1}
+.logo{width:min(320px,84%);margin:0 auto;display:block;filter:drop-shadow(3px 4px 0 rgba(0,0,0,.45))}
+.en{margin-top:6px;font-family:Anton,sans-serif;font-size:20px;letter-spacing:.06em;text-shadow:2px 2px 0 var(--ink)}
+.en em{font-family:"Kaushan Script",cursive;font-style:normal;color:var(--yellow);margin-left:6px}
+.eyebrow{display:inline-block;background:var(--ink);color:var(--yellow);font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:6px 14px;transform:rotate(-2deg);margin:18px 0 10px}
+h1{font-family:Anton,sans-serif;font-weight:400;font-size:32px;line-height:1.1;text-transform:uppercase;text-shadow:3px 3px 0 var(--ink)}
+.lede{max-width:440px;margin:10px auto 0;color:#FFE2D2;font-size:15px}
+.flames{position:absolute;left:0;right:0;bottom:-2px;height:30px;z-index:2;
+  background:radial-gradient(18px 30px at 18px 100%,var(--ember) 60%,transparent 62%) 0 100%/36px 30px repeat-x,
+             radial-gradient(11px 19px at 11px 100%,var(--yellow) 60%,transparent 62%) 7px 100%/36px 19px repeat-x}
+
+.wrap{max-width:580px;margin:0 auto;padding:22px 16px 40px;display:grid;gap:20px}
+.card{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:22px 20px;box-shadow:6px 6px 0 var(--ink)}
+.card h2{font-family:Anton,sans-serif;font-weight:400;font-size:24px;text-transform:uppercase;color:var(--ink);line-height:1.15;margin-bottom:6px}
+.card p{font-size:14.5px}
+.card p+p{margin-top:8px}
+.sub{font-size:14px;margin-bottom:14px}
+.step{display:inline-block;background:var(--red);color:#fff;font-family:Anton,sans-serif;font-size:14px;border-radius:6px;padding:0 8px;margin-right:6px;vertical-align:3px}
+
+.cats{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.cat{font-size:12px;font-weight:700;background:var(--yellow);color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:2px 10px}
+
+.map{display:flex;gap:14px;align-items:center;text-decoration:none;color:inherit}
+.mapimg{flex:0 0 96px;height:96px;border-radius:14px;border:3px solid var(--ink);object-fit:cover}
+.mapbody strong{display:block;color:var(--ink);font-size:16px}
+.mapbody span{display:block;font-size:13.5px}
+.mapcta{color:var(--red);font-weight:700;margin-top:4px}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.grp{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin:14px 0 6px}
+.grp:first-of-type{margin-top:0}
+.chip{font:inherit;font-size:13.5px;font-weight:600;padding:7px 13px;border-radius:999px;cursor:pointer;
+  background:var(--cream);color:var(--ink);border:2px solid var(--ink)}
+.chip[aria-pressed="true"]{background:var(--red);color:#fff;box-shadow:2px 2px 0 var(--ink)}
+.chip[aria-pressed="true"]::before{content:"✓ "}
+
+.lbl{display:block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:6px}
+textarea{width:100%;min-height:150px;font:inherit;font-size:15px;color:var(--ink);padding:12px 14px;border:2px solid var(--ink);border-radius:12px;background:#FFFCF5;resize:vertical}
+textarea:focus{outline:3px solid var(--yellow);outline-offset:1px}
+.row{display:flex;gap:10px;margin-top:14px}
+.btn{font:inherit;font-weight:700;font-size:15px;border-radius:999px;padding:13px 18px;cursor:pointer;border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink);text-decoration:none;text-align:center}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn.main{flex:1;background:var(--yellow);color:var(--ink)}
+.btn.ghost{background:#fff;color:var(--ink)}
+.note{font-size:12.5px;margin-top:12px;color:#7a685c}
+
+.icons{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;margin-top:10px}
+.icw{display:flex;flex-direction:column;align-items:center;gap:6px}
+.ic{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;color:#fff;background:var(--red);border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.ic svg{width:24px;height:24px}
+.ic.dark{background:var(--ink);color:var(--yellow)}
+.iclab{font-size:12px;font-weight:600;color:var(--ink)}
+footer{text-align:center;font-size:12px;color:#8f7f73;padding:0 8px}
+
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,30px);opacity:0;background:var(--ink);color:var(--yellow);
+  padding:12px 18px;border-radius:12px;font-weight:600;font-size:14px;transition:.25s;pointer-events:none;max-width:90vw;text-align:center;z-index:9}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="logo" src="img/logo.png" alt="Chiranjeevi Dhaba">
+  <div class="en">CHIRANJEEVI<em>Dhaba</em></div>
+  <div class="eyebrow">We'd love your feedback</div>
+  <h1>Enjoyed the food?<br>Tell Google about it.</h1>
+  <p class="lede">A quick review helps more food lovers in Bhimavaram find real wood-fire cooking.</p>
+  <div class="flames" aria-hidden="true"></div>
+</header>
+
+<main class="wrap">
+
+  <section class="card">
+    <h2>About Chiranjeevi Dhaba</h2>
+    <p>Chiranjeevi Dhaba is a wood-fire kitchen in Bhimavaram, started by a lifelong Megastar fan who wanted a dhaba that serves food and nostalgia together.</p>
+    <p>Hot pulkas off the fire, tandoori, biryanis and dhaba curries, served in a hall painted with retro Telugu cinema posters and the "Pride of Godavari" wall.</p>
+    <div class="cats">
+      <span class="cat">Wood fire kitchen</span>
+      <span class="cat">Starters</span>
+      <span class="cat">Biryani</span>
+      <span class="cat">Curries</span>
+      <span class="cat">Pulka</span>
+      <span class="cat">Badam milk</span>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Find us</h2>
+    <a class="map" id="mapLink" href="#" target="_blank" rel="noopener">
+      <img class="mapimg" src="img/g00.jpg" alt="Chiranjeevi Dhaba restaurant front">
+      <div class="mapbody">
+        <strong>Chiranjeevi Dhaba</strong>
+        <span>Main Rd, Juvvalapalem Rd, opp. SRKR Engineering College, Bhimavaram, Andhra Pradesh 534204</span>
+        <span class="mapcta">Get directions on Google Maps &rarr;</span>
+      </div>
+    </a>
+  </section>
+
+  <section class="card">
+    <h2><span class="step">1</span>How did you feel?</h2>
+    <p class="sub">Tap everything that matches your visit.</p>
+    <div class="chips" data-set="feel">
+      <button class="chip" type="button" aria-pressed="true"  data-k="taste">Loved the taste</button>
+      <button class="chip" type="button" aria-pressed="true"  data-k="firewood">Smoky wood-fire flavour</button>
+      <button class="chip" type="button" aria-pressed="false" data-k="hot">Served hot &amp; fresh</button>
+      <button class="chip" type="button" aria-pressed="false" data-k="portion">Generous portions</button>
+      <button class="chip" type="button" aria-pressed="false" data-k="value">Value for money</button>
+      <button class="chip" type="button" aria-pressed="false" data-k="fast">Quick service</button>
+      <button class="chip" type="button" aria-pressed="false" data-k="staff">Friendly staff</button>
+      <button class="chip" type="button" aria-pressed="false" data-k="vibe">Retro walls &amp; vibe</button>
+      <button class="chip" type="button" aria-pressed="false" data-k="clean">Clean &amp; spacious</button>
+      <button class="chip" type="button" aria-pressed="false" data-k="family">Great with family</button>
+      <button class="chip" type="button" aria-pressed="false" data-k="friends">Fun with friends</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="step">2</span>What did you have?</h2>
+    <p class="sub">Pick the dishes you ordered.</p>
+    <div class="grp">Starters</div>
+    <div class="chips" data-set="dish">
+      <button class="chip" type="button" aria-pressed="false">Butter Tandoori Chicken</button>
+      <button class="chip" type="button" aria-pressed="false">Chicken 65</button>
+      <button class="chip" type="button" aria-pressed="false">Chilli Chicken</button>
+      <button class="chip" type="button" aria-pressed="false">RR Chicken</button>
+      <button class="chip" type="button" aria-pressed="false">Chicken Lollypop</button>
+      <button class="chip" type="button" aria-pressed="false">Chicken Pakodi</button>
+      <button class="chip" type="button" aria-pressed="false">Butter Garlic Prawns</button>
+      <button class="chip" type="button" aria-pressed="false">Paneer 65</button>
+      <button class="chip" type="button" aria-pressed="false">Chilli Paneer</button>
+      <button class="chip" type="button" aria-pressed="false">Mushroom Chilli</button>
+    </div>
+    <div class="grp">Biryani &amp; rice</div>
+    <div class="chips" data-set="dish">
+      <button class="chip" type="button" aria-pressed="true">Supreme Chicken Biryani</button>
+      <button class="chip" type="button" aria-pressed="false">Chicken Fry Piece Biryani</button>
+      <button class="chip" type="button" aria-pressed="false">Mixed Biryani</button>
+      <button class="chip" type="button" aria-pressed="false">Supreme Veg Biryani</button>
+      <button class="chip" type="button" aria-pressed="false">Chicken Fried Rice</button>
+      <button class="chip" type="button" aria-pressed="false">Noodles</button>
+    </div>
+    <div class="grp">Curries &amp; pulka</div>
+    <div class="chips" data-set="dish">
+      <button class="chip" type="button" aria-pressed="true">Pulka</button>
+      <button class="chip" type="button" aria-pressed="false">Ramba Chicken</button>
+      <button class="chip" type="button" aria-pressed="false">Sri Devi Chicken</button>
+      <button class="chip" type="button" aria-pressed="false">Kaju Chicken</button>
+      <button class="chip" type="button" aria-pressed="false">Methi Chicken</button>
+      <button class="chip" type="button" aria-pressed="false">Egg Masala</button>
+      <button class="chip" type="button" aria-pressed="false">Palak Paneer</button>
+      <button class="chip" type="button" aria-pressed="false">Paneer Butter Masala</button>
+      <button class="chip" type="button" aria-pressed="false">Kaju Tomato</button>
+      <button class="chip" type="button" aria-pressed="false">Veg Radhika</button>
+    </div>
+    <div class="grp">Dessert</div>
+    <div class="chips" data-set="dish">
+      <button class="chip" type="button" aria-pressed="false">Badam Milk</button>
+      <button class="chip" type="button" aria-pressed="false">Talaas</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="step">3</span>Your review</h2>
+    <label class="lbl" for="t">Generated from your picks, edit freely</label>
+    <textarea id="t" aria-describedby="hint"></textarea>
+    <div class="row">
+      <button class="btn ghost" id="again" type="button">&#8635; New draft</button>
+      <button class="btn main" id="go" type="button">Copy &amp; open Google reviews</button>
+    </div>
+    <p class="note" id="hint">This copies your review and opens the Google review box for Chiranjeevi Dhaba. Choose your stars, paste and post. Please write only about a visit you actually made.</p>
+  </section>
+
+  <section class="card">
+    <h2 style="text-align:center">Follow &amp; contact</h2>
+    <div class="icons">
+      <div class="icw"><a class="ic" href="https://www.instagram.com/chiranjeevi_dhaba/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.4" cy="6.6" r="1.15" fill="currentColor" stroke="none"/></svg></a><span class="iclab">Instagram</span></div>
+      <div class="icw"><a class="ic" href="https://www.facebook.com/100088524583187" target="_blank" rel="noopener" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.8c0-.9.3-1.5 1.6-1.5h1.7V3.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.6V13h2.7v8h3.2z"/></svg></a><span class="iclab">Facebook</span></div>
+      <div class="icw"><a class="ic dark" href="https://chakravarthiperumalla.github.io/chiranjeevi-dhaba-website/" target="_blank" rel="noopener" aria-label="Website">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 2.5 15 0 18M12 3c-2.5 2.6-2.5 15 0 18"/></svg></a><span class="iclab">Website</span></div>
+      <div class="icw" id="callW" hidden><a class="ic dark" id="callA" href="#" aria-label="Call">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6.6 3h3l1.5 4-2 1.4a12 12 0 0 0 5.5 5.5l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.2 2 2 0 0 1 6.6 3Z"/></svg></a><span class="iclab">Call</span></div>
+      <div class="icw" id="waW" hidden><a class="ic" id="waA" style="background:#25D366" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg></a><span class="iclab">WhatsApp</span></div>
+    </div>
+  </section>
+
+  <footer>
+    Demo review page prepared for Chiranjeevi Dhaba, Bhimavaram. Not an official page of the business.<br>
+    Details from the restaurant's public Google Maps listing, menu and Instagram.
+  </footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ---- Fill in when you have them. Empty = icon hidden. ---- */
+const PHONE = "";       // e.g. "+919876543210"
+const WHATSAPP = "";    // digits only, e.g. "919876543210"
+/* ---------------------------------------------------------- */
+
+const PLACE_ID = "ChIJX3hpaAAtNjoRI-ZFglKwrcs";
+const REVIEW_URL = "https://search.google.com/local/writereview?placeid=" + PLACE_ID;
+document.getElementById("mapLink").href =
+  "https://www.google.com/maps/dir/?api=1&destination=16.5424971,81.4958327&destination_place_id=" + PLACE_ID;
+if (PHONE){ document.getElementById("callA").href = "tel:" + PHONE; document.getElementById("callW").hidden = false; }
+if (WHATSAPP){ document.getElementById("waA").href = "https://wa.me/" + WHATSAPP; document.getElementById("waW").hidden = false; }
+
+const FEEL = {
+  taste:    ["The food was really tasty.", "Loved the taste of everything we ordered."],
+  firewood: ["You can taste the wood-fire cooking, it has a nice smoky flavour.", "The wood-fire flavour makes it different from regular restaurants."],
+  hot:      ["Everything came to the table hot and fresh.", "Food was served hot, straight off the fire."],
+  portion:  ["Portions were generous.", "Good quantity, nobody left hungry."],
+  value:    ["Prices are fair for the quality.", "Good value for money."],
+  fast:     ["Service was quick.", "Food came out quickly even though it was busy."],
+  staff:    ["Staff were friendly and helpful.", "The staff were polite and took good care of us."],
+  vibe:     ["The retro Telugu cinema poster walls are fun, great for photos.", "Loved the nostalgic vibe and the painted walls."],
+  clean:    ["The place is clean and spacious.", "Spacious hall, clean tables."],
+  family:   ["A good place to come with family.", "We came as a family and everyone enjoyed it."],
+  friends:  ["A fun place to hang out with friends.", "Came with friends and had a great time."]
+};
+/* a few dishes get their own line; the rest are listed by name */
+const DISH_LINE = {
+  "Pulka": ["The pulkas were soft and best eaten hot.", "Hot pulkas straight off the fire, really good."],
+  "Supreme Chicken Biryani": ["The supreme chicken biryani was full of flavour.", "Supreme chicken biryani was the highlight."],
+  "Butter Tandoori Chicken": ["The butter tandoori chicken was smoky and juicy.", "Butter tandoori chicken was nicely charred."],
+  "Badam Milk": ["Finished with a chilled badam milk, perfect.", "Don't skip the badam milk."]
+};
+const OPENERS = ["Visited Chiranjeevi Dhaba in Bhimavaram.",
+                 "Had lunch at Chiranjeevi Dhaba, opposite SRKR college.",
+                 "Went to Chiranjeevi Dhaba, Bhimavaram for dinner.",
+                 "Tried Chiranjeevi Dhaba in Bhimavaram."];
+const CLOSERS = ["Will definitely come again.", "Recommended for anyone who loves dhaba food.", "Worth a visit."];
+
+const ta = document.getElementById("t");
+const chips = [...document.querySelectorAll(".chip")];
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const on = set => chips.filter(c => c.closest(".chips").dataset.set === set && c.getAttribute("aria-pressed") === "true");
+const list = a => a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1];
+
+function compose(){
+  const feel = on("feel").map(c => pick(FEEL[c.dataset.k]));
+  const dishes = on("dish").map(c => c.textContent.trim());
+  const named = dishes.filter(d => DISH_LINE[d]).slice(0, 2);
+  const rest = dishes.filter(d => !named.includes(d));
+  const parts = [pick(OPENERS)];
+  if (dishes.length) parts.push("We had the " + list(dishes) + ".");
+  named.forEach(d => parts.push(pick(DISH_LINE[d])));
+  if (!named.length && rest.length) parts.push("The " + rest[0] + " was really good.");
+  parts.push(...feel, pick(CLOSERS));
+  ta.value = parts.join(" ");
+}
+chips.forEach(c => c.addEventListener("click", () => {
+  c.setAttribute("aria-pressed", c.getAttribute("aria-pressed") === "true" ? "false" : "true");
+  compose();
+}));
+document.getElementById("again").addEventListener("click", compose);
+compose();
+
+const toast = document.getElementById("toast");
+let tt;
+function say(m){ toast.textContent = m; toast.classList.add("show"); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove("show"), 3200); }
+async function copyText(text){
+  try { await navigator.clipboard.writeText(text); return true; }
+  catch(e){
+    try { ta.focus(); ta.select(); ta.setSelectionRange(0, text.length); const ok = document.execCommand("copy"); ta.blur(); return ok; }
+    catch(_) { return false; }
+  }
+}
+document.getElementById("go").addEventListener("click", async () => {
+  const text = ta.value.trim();
+  if (!text){ say("Pick a few options or write about your visit first"); return; }
+  const w = window.open(REVIEW_URL, "_blank");
+  if (w) w.opener = null;
+  const ok = await copyText(text);
+  say(ok ? "Review copied. Paste it on Google and post." : "Could not copy, long-press the text to copy it.");
+  if (!w) window.location.href = REVIEW_URL;
+});
+</script>
+</body>
+</html>
